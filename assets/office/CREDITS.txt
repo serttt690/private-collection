@@ -1,0 +1,9 @@
+Field recordings from Freesound, all CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+
+city.mp3 - https://freesound.org/people/qubodup/sounds/223093/
+transport.mp3 - https://freesound.org/people/AviZiv/sounds/554524/
+rain.mp3 - https://freesound.org/people/AderuMoro/sounds/845591/
+clock.mp3 - https://freesound.org/people/AppleCorey/sounds/635061/
+Rain excerpt trimmed for looping. Recorder cues, fades and filtering applied in Web Audio.
+room.mp3 - Soup_UnderScore - https://freesound.org/people/Soup_UnderScore/sounds/708021/ (CC0)

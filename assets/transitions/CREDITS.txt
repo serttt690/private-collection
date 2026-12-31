@@ -1,0 +1,4 @@
+CC0 1.0, Freesound. Trimmed and converted to mono 32 kHz.
+tape.wav - raymonster - https://freesound.org/people/raymonster/sounds/134779/
+ice.wav - snds_good - https://freesound.org/people/snds_good/sounds/554856/
+receiver.mp3 - Rotary Phone Pick up and Hang up - cookies+policy - https://freesound.org/people/cookies%2Bpolicy/sounds/556491/ (CC0, original preview)
